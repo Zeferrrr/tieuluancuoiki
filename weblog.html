@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SV News — Blog Tin Tức Sinh Viên</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./">SV<span>News</span></a>
+      <nav class="nav">
+        <button id="btn-all" class="nav-btn active">Tất cả</button>
+        <button id="btn-news" class="nav-btn">Học tập</button>
+        <button id="btn-life" class="nav-btn">Đời sống</button>
+        <button id="btn-tech" class="nav-btn">Công nghệ</button>
+      </nav>
+      <div class="search-wrap">
+        <input id="search" type="search" placeholder="Tìm bài... (tiêu đề, tóm tắt, tag)"/>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section class="hero">
+      <div class="hero-left">
+        <h1>Tin tức & chia sẻ dành cho sinh viên</h1>
+        <p>Thông tin học bổng, kinh nghiệm ôn thi, mẹo lập trình, đời sống ký túc xá — cập nhật nhanh, dễ đọc.</p>
+        <a class="btn" href="#featured">Bài nổi bật</a>
+      </div>
+      <div class="hero-right" id="featured-card">
+        <!-- featured card loaded by JS -->
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="stats" id="result-count">Đang tải...</div>
+      <select id="sort" title="Sắp xếp">
+        <option value="newest">Mới nhất</option>
+        <option value="oldest">Cũ nhất</option>
+        <option value="popular">Xu hướng</option>
+      </select>
+    </section>
+
+    <section class="grid" id="posts-grid">
+      <!-- bài được render ở đây -->
+    </section>
+
+    <aside class="sidebar">
+      <div class="card">
+        <h3>Tags</h3>
+        <div id="tags" class="tags">
+          <!-- tags by JS -->
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Bài mới</h3>
+        <ul id="recent" class="recent-list">
+          <!-- recent -->
+        </ul>
+      </div>
+    </aside>
+
+    <section id="article-view" class="article-view hidden">
+      <!-- trang chi tiết -->
+      <a class="back" href="./">← Quay lại</a>
+      <article id="article-content"></article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> SV News — Blog tin tức cho sinh viên. Thiết kế đơn giản, mở rộng dễ dàng.</p>
+    </div>
+  </footer>
+
+  <!-- Data + Scripts -->
+  <script src="articles.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
